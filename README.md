@@ -44,6 +44,12 @@ has your assistant read the French company registry, `recherche-entreprises.api.
 - **The tour.** Leadbay records on your account that you saw or hid the tour, so it is not offered again.
 - **What your assistant saves.** `save_facts` sends public facts read on public pages, each with its page and date.
   They become visible to every Leadbay user. Nothing you did or plan, and nothing private, is accepted.
+- **The people in Leadbay's results.** Leadbay shows people at companies with their public professional facts and, when
+  a user asks, their work email or phone. Sources: public web pages (company sites, press, public registers, public
+  profiles) found through Exa, company registries, and the contact providers Treg and FullEnrich; each fact keeps its
+  source and date. Legal basis: legitimate interest (GDPR Article 6(1)(f)); in the US, information lawfully made public.
+  A listed person can see, correct or remove what Leadbay holds about them, with no reason needed, by writing to
+  contact@leadbay.ai.
 
 Details: [privacy policy](https://leadbay.ai/privacy-policy) and [terms](https://leadbay.ai/terms-of-use).
 
