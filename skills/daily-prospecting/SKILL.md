@@ -28,12 +28,10 @@ keep prospecting with an assistant are the ones whose assistant does this on a s
    `resume` and `count` goes on with the same search and brings only companies it never listed, today or any later
    morning: the task's prompt holds it, and nothing has to be kept between runs. Leadbay keeps no list of what was sent to
    whom.
-5. **The schedule.** Leadbay's `tour` with `daily` (the list's title, its `search` with `where` and any size filter,
-   `seeds`, `contact`, `n` a day, `sells`, `leave_out`, `sent`: every company shown in this conversation, and `resume`:
-   the search's handle) returns `task.prompt`, the routine below written out by Leadbay. With your host's scheduled-task
-   tool, a task on weekdays at the hour they read it (7:00 by default), with that prompt as written: the run sees
-   nothing of this conversation. With no such tool (a chat app), give them the prompt to paste, and where: Cowork,
-   Scheduled; ChatGPT, Tasks; Claude Code, /schedule.
+5. **The schedule.** Write the routine's prompt as the next section says, with the search's `resume` and every company
+   shown in this conversation as already sent. With your host's scheduled-task tool, a task on weekdays at the hour
+   they read it (7:00 by default), with that prompt: the run sees nothing of this conversation. With no such tool (a
+   chat app), give them the prompt to paste, and where: Cowork, Scheduled; ChatGPT, Tasks; Claude Code, /schedule.
 6. **One short message**: what arrives, when, where, and how to change it. The routine finds and lists, and messages
    nobody; what the pages said goes to Leadbay with `save_facts`. A user who wants to validate each message before it leaves keeps it running: each morning's list
    is what they validate, and their go is what sends a message.
@@ -59,4 +57,4 @@ Write it in the user's language, with everything filled in:
   All of it in the user's language and words: the file's lines and resume values stay out of it.
 - In a host that draws Leadbay's views (the Claude app, ChatGPT), the message is drawn: Leadbay's `tour` with
   `morning` (today's companies in order, each `{id, why, line}`, why and line in the user's language; `title`, `contact`, `meet`, `mail`, `crm` as set up; `short`:
-  what fell short, a line each). Its answer says what the chat adds: one sentence.
+  what fell short, a line each).
